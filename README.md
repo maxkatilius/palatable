@@ -139,7 +139,7 @@ palatable/
 ### Install and run locally
 
 ```bash
-git clone https://github.com/maxkat33/palatable.git
+git clone https://github.com/maxkatilius/palatable.git
 cd palatable
 yarn install        # or: npm install
 yarn dev            # or: npm run dev
@@ -203,4 +203,4 @@ These scripts are one-off tools for preparing data. They are not part of the run
 
 ## Author
 
-**Max Katilius**: [GitHub @maxkat33](https://github.com/maxkat33)
+**Max Katilius**: [GitHub @maxkatilius](https://github.com/maxkatilius)
