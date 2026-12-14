@@ -58,32 +58,6 @@ const findClosestColorName = (hexValue) => {
     return closestName
 }
 
-// const getColorNameFromLAB = (l, a, b) => {
-//   console.log("1")
-//   let closestColor = null;
-//   let smallestDistance = Infinity;
-  
-//   for (const dbColor in hexNames) {
-//     const labOfDbColor = chroma(dbColor).lab()
-//       console.log("2")
-
-    
-//     const color1 = { L: l, A: a, B: b };
-//     const color2 = { L: labOfDbColor[0], A: labOfDbColor[1], B: labOfDbColor[2] };
-    
-//     const distance = DeltaE.getDeltaE94(color1, color2);
-    
-//     if (distance < smallestDistance) {
-//       smallestDistance = distance;
-//       closestColor = dbColor;
-//     }
-//   }
-
-//   console.log(closestColor)
-  
-//   return hexNames[closestColor];
-// };
-
 const Chroma = (colorInput) => {
     if (!chroma.valid(colorInput)) {
       console.log("invalid")
@@ -401,7 +375,7 @@ export const getSplitComplementaryColors = (hsl, count) => {
   return splitComplementaryColors;
 };
 
-export const getSplitComplementaryColor = (hsl) => {Z
+export const getSplitComplementaryColor = (hsl) => {
   const variationRange = 10;
   const splitAngle = 30; // the angle of divergence on either side of the direct complement
 

@@ -18,25 +18,16 @@ const Generator = () => {
 		setColors,
 		isCopyModalVisible,
 		isSaveModalVisible,
+		setIsSaveModalVisible,
 		isSaveDisabledModalVisible,
 		setIsSaveDisabledModalVisible,
 		generatePalette,
-		lockedColors,
 		resetPalette,
 	} = useColorContext();
-
-	React.useEffect(() => {
-		console.log("hello");
-	}, [colors]);
 
 	const colorEls = colors.map((color) => {
 		return <Color key={color.id} color={color} setColors={setColors} />;
 	});
-
-	const savePalette = (data) => {
-		const paletteId = nanoid();
-		localStorage.setItem(paletteId, { ...lockedColors });
-	};
 
 	const location = useLocation();
 
@@ -65,7 +56,7 @@ const Generator = () => {
 		return () => {
 			document.removeEventListener("keydown", handleKeyDown);
 		};
-	}, [seedColor, mode, count, generatePalette]); // Include generatePalette as a dependency
+	}, [seedColor, mode, count, generatePalette, isSaveModalVisible]);
 
 	return (
 		<section className="generator flex-col">

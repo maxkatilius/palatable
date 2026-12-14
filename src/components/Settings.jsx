@@ -156,7 +156,7 @@ const Settings = () => {
 									type="radio"
 									id="rich"
 									name="filter"
-									value="rich"
+									value="Rich"
 								/>
 								<label htmlFor="rich">Rich</label>
 							</div>
